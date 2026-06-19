@@ -1,0 +1,15 @@
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\bin\Debug\net8.0\TaskKaya.exe
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\bin\Debug\net8.0\TaskKaya.deps.json
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\bin\Debug\net8.0\TaskKaya.runtimeconfig.json
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\bin\Debug\net8.0\TaskKaya.dll
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\bin\Debug\net8.0\TaskKaya.pdb
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\obj\Debug\net8.0\TaskKaya.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\obj\Debug\net8.0\TaskKaya.AssemblyInfoInputs.cache
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\obj\Debug\net8.0\TaskKaya.AssemblyInfo.cs
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\obj\Debug\net8.0\TaskKaya.csproj.CoreCompileInputs.cache
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\obj\Debug\net8.0\TaskKaya.dll
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\obj\Debug\net8.0\refint\TaskKaya.dll
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\obj\Debug\net8.0\TaskKaya.pdb
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\obj\Debug\net8.0\TaskKaya.genruntimeconfig.cache
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\obj\Debug\net8.0\ref\TaskKaya.dll
+C:\Users\25-0090C\source\repos\TaskKaya\TaskKaya\obj\Debug\net8.0\TaskKaya.sourcelink.json

@@ -1,0 +1,3 @@
+Marco|APPLIED|trace;JOB684
+Gian|DECLINED|Your application for 'Need help with Aldin' (ID: JOB684) was declined by the employer.
+k|APPROVED|Great news! Employer 'Marco' has ACCEPTED you for the job 'Need help with Aldin' (ID: JOB684). You can start work now.
